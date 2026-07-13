@@ -1,0 +1,24 @@
+.main {
+  text-align: center;
+  background-color: black;
+}
+
+#my-leaflet-container {
+  height: 97.9vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000000;
+}
+
+.leaflet-control-attribution {
+  background-color: #EB33A4 !important;
+  color: white !important;
+}
+
+.leaflet-control-attribution a {
+  color: white !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid white !important;
+}
